@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Sources audio brutes, trop lourdes pour le dépôt
+*.wav
